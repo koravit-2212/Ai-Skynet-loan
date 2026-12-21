@@ -7,4 +7,3 @@
 - ไฟล์ในโฟลเดอร์นี้สร้างจากโน้ตบุ๊กนั้น: `model.json` และ `meta.json` (cell 12), `streamlit_app.py` และ `requirements.txt` (cell 13)
 - ข้อจำกัดและความเป็นธรรม ดูในแท็บ Responsible AI ของเว็บ
 
-เว็บ Streamlit >> https://ai-skynet-loan-genvxf4fjsaxcnfpnjjrpq.streamlit.app/
